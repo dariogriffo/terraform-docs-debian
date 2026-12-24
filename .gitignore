@@ -1,0 +1,21 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded / extracted upstream release artifacts
+terraform-docs-v*-linux-*/
+terraform-docs-v*-linux-*.tar.gz
+terraform-docs-v*-linux-*.sha256
+terraform-docs-[0-9]*/
+/completions/
+/usr/
+/DEBIAN/
+/t/
+.terraform_docs_release_name
+
+.idea/*
+.DS_Store

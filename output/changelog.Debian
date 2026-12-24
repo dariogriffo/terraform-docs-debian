@@ -1,0 +1,18 @@
+terraform-docs (FULL_VERSION) stable; urgency=low
+
+  ## v0.25.1 (2026-11-12)
+
+  - Release tooling moved to goreleaser v2; no change to the CLI itself
+    since v0.25.0.
+
+  ## v0.25.0 (2026-11-12)
+
+  - tfvars hcl renders explicit null variable defaults as null.
+    ([#947](https://github.com/terraform-docs/terraform-docs/pull/947))
+  - Shows "No resources." instead of an empty table when the visible
+    resource kind has no entries.
+    ([#952](https://github.com/terraform-docs/terraform-docs/pull/952))
+  - Typo fixes and dependency updates (Go modules, gRPC, x/net, x/crypto).
+
+  The complete upstream changelog lives at
+  https://github.com/terraform-docs/terraform-docs/releases

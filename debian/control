@@ -1,0 +1,24 @@
+Source: terraform-docs
+Section: devel
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Build-Depends: debhelper-compat (= 13), wget, ca-certificates
+Standards-Version: 4.6.2
+Homepage: https://terraform-docs.io
+Rules-Requires-Root: no
+
+Package: terraform-docs
+Architecture: amd64 arm64 armhf
+Depends: ${misc:Depends}
+Description: generate documentation from Terraform and OpenTofu modules
+ terraform-docs reads the variables, outputs, providers, requirements,
+ modules and resources of a Terraform or OpenTofu module and writes them out
+ as Markdown tables or documents, AsciiDoc, JSON, YAML, TOML, XML, HCL or
+ JSON tfvars, or coloured terminal output. It can inject the result between
+ markers in an existing README (--output-file), check in CI that the README
+ is up to date (--output-check), walk submodules (--recursive) and read its
+ settings from a .terraform-docs.yml file.
+ .
+ It parses the .tf files itself, so neither terraform nor tofu has to be
+ installed. Only --output-values without --output-values-from runs
+ "terraform output -json". Bash, zsh and fish completions are included.
